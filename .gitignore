@@ -1,0 +1,38 @@
+# Build directories
+/build/
+/cmake-build-*/
+/out/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+build.ninja
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+
+# IDE
+.idea/
+.vscode/
+
+# Neovim
+*.swp
+*.swo
+.Session.vim
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
