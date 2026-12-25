@@ -3,6 +3,7 @@ add_library(duclover_ui)
 target_sources(duclover_ui
   PRIVATE
     main_window.cc
+    sidebar.cc
 
   PUBLIC
     FILE_SET HEADERS
@@ -10,6 +11,7 @@ target_sources(duclover_ui
       ${PROJECT_SOURCE_DIR}/include
     FILES
       ${PROJECT_SOURCE_DIR}/include/duclover/ui/main_window.h
+      ${PROJECT_SOURCE_DIR}/include/duclover/ui/sidebar.h   
 )
 
 target_link_libraries(duclover_ui
