@@ -1,6 +1,18 @@
-add_library(duclover_ui INTERFACE)
+add_library(duclover_ui)
 
-target_include_directories(duclover_ui
-    INTERFACE
-        ${PROJECT_SOURCE_DIR}/include
+target_sources(duclover_ui
+  PRIVATE
+    main_window.cc
+
+  PUBLIC
+    FILE_SET HEADERS
+    BASE_DIRS
+      ${PROJECT_SOURCE_DIR}/include
+    FILES
+      ${PROJECT_SOURCE_DIR}/include/duclover/ui/main_window.h
+)
+
+target_link_libraries(duclover_ui
+  PUBLIC
+    Qt6::Widgets
 )
